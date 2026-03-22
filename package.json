@@ -28,7 +28,7 @@
     "@types/react-dom": "^19.2.2",
     "autoprefixer": "^10.4.21",
     "bcryptjs": "^3.0.3",
-    "next": "^16.0.1",
+    "next": "16.0.10",
     "next-auth": "^5.0.0-beta.30",
     "nodemailer": "^6.10.1",
     "openai": "^6.8.1",
